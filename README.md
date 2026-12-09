@@ -114,10 +114,10 @@ still the manual community step above.)*
 
 ## Source
 Built from these trees (branch `a16-port`):
-- Device: https://github.com/MARKHEERS/device_amazon_thor
-- Common: https://github.com/MARKHEERS/device_amazon_hdx-common
-- Wi-Fi:  https://github.com/MARKHEERS/device_amazon_hdx-common_compat-wireless
-- Kernel: https://github.com/MARKHEERS/kernel_amazon_hdx-common
+- Device: https://github.com/KickinthenuT/device_amazon_thor
+- Common: https://github.com/KickinthenuT/device_amazon_hdx-common
+- Wi-Fi:  https://github.com/KickinthenuT/device_amazon_hdx-common_compat-wireless
+- Kernel: https://github.com/KickinthenuT/kernel_amazon_hdx-common
 
 ## Credits & licenses
 - **LineageOS** project and contributors (ROM base, Apache-2.0 / various).
