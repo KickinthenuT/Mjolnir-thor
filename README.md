@@ -79,7 +79,7 @@ part of this project:**
 4. **Install** → `Mjolnir-1.0-thor.zip` → swipe to flash.
 5. **Install** → the **MindTheGapps** zip → swipe to flash. *(Same session, right after the ROM.)*
 6. *(optional)* Flash **Magisk** for root (see below).
-7. **Reboot → System.** First boot is slow (5–10 min, Dalvik/ART). A long boot animation is normal.
+7. **Reboot → System.** First boot takes a minute. A long boot animation is normal.
 
 > **ADB sideload alternative:** in TWRP go **Advanced → ADB Sideload**, then on the PC run
 > `adb sideload Mjolnir-1.0-thor.zip` (repeat for GApps / Magisk).

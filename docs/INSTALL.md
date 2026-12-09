@@ -18,7 +18,7 @@
 5. When it finishes, start sideload again and flash GApps:
    `adb sideload MindTheGapps-16.0.0-arm-*.zip`
 6. *(optional root)* start sideload again: `adb sideload Magisk.zip`
-7. **Reboot → System.** First boot takes 5–10+ minutes.
+7. **Reboot → System.** First boot takes a minute.
 
 ## Method B — copy to tablet, install in TWRP
 1. Copy the ROM zip + GApps zip to the tablet's storage.
